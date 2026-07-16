@@ -1,5 +1,4 @@
 # Task-1_PP_MLOps_Sustri-Elina-Simamora
-#  MLOps Hands-On 1
 
 ### Deskripsi Proyek
 
