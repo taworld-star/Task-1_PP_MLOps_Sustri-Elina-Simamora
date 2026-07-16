@@ -2,7 +2,9 @@
 
 ### Deskripsi Proyek
 
-Proyek ini merupakan implementasi dari **Hands-On 1** SISTECH 2026 – Machine Learning Operations. Tujuan utama adalah membangun fondasi sistem prediksi **Risk Score** (0–100) yang menggambarkan tingkat risiko suatu lokasi pada waktu tertentu berdasarkan data kejahatan historis Chicago.
+Proyek ini merupakan implementasi dari **Hands-On 1** SISTECH 2026 – Machine Learning Operations. 
+Tujuan utama adalah membangun fondasi sistem prediksi **Risk Score** (0–100) yang menggambarkan tingkat risiko
+suatu lokasi pada waktu tertentu berdasarkan data kejahatan historis Chicago.
 
 Saya mengolah dataset **Chicago Crimes** (8.5M+ records) menjadi sebuah dataset fitur dan label yang siap untuk dimodelkan di Hands-On 2. Prosesnya mencakup:
 
@@ -14,10 +16,12 @@ Saya mengolah dataset **Chicago Crimes** (8.5M+ records) menjadi sebuah dataset 
 ### Struktur Repositori
 
 ├── SISTECH_HO1_Enhanced.ipynb # Notebook utama (kode lengkap)
+
 ├── features_labels.csv # Dataset akhir (fitur + label)
+
 ├── features_labels.parquet # Dataset dalam format Parquet (opsional)
+
 ├── README.md # Dokumentasi proyek
-└── Laporan_HO1_MLOps.md # Laporan singkat (justifikasi & refleksi)
 
 
 ### Cara Menjalankan
